@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "archives": [
     {
+      "id": "2026-11",
+      "type": "monthly",
+      "month": "2026-11",
+      "title": "2026년 11월 랭킹",
+      "snapshotAt": "2026-11-30T15:00:00.037Z",
+      "totalUsers": 226,
+      "path": "archives/2026-11.json"
+    },
+    {
       "id": "2026-initial",
       "type": "initial",
       "month": null,
